@@ -7,3 +7,4 @@ Chapter select:
 * [World guard](https://github.com/Mindgamesnl/OpenAudioMc/wiki/Worldguard-regions)
 * [Permissions](https://github.com/Mindgamesnl/OpenAudioMc/wiki/Permissions)
 * [Play modes](https://github.com/Mindgamesnl/OpenAudioMc/wiki/Play-modes)
+* [Authentication](https://github.com/Mindgamesnl/OpenAudioMc/wiki/OpenAudioMc-Authentication)
