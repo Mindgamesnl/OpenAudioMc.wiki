@@ -1,1 +1,9 @@
 Welcome to the OpenAudioMc wiki!
+
+Chapter select:
+* [Audio commands](https://github.com/Mindgamesnl/OpenAudioMc/wiki/Audio-commands)
+* [Philips hue](https://github.com/Mindgamesnl/OpenAudioMc/wiki/Philips-hue)
+* [Player selectors](https://github.com/Mindgamesnl/OpenAudioMc/wiki/Player-selectors)
+* [World guard](https://github.com/Mindgamesnl/OpenAudioMc/wiki/Worldguard-regions)
+* [Permissions](https://github.com/Mindgamesnl/OpenAudioMc/wiki/Permissions)
+* [Play modes](https://github.com/Mindgamesnl/OpenAudioMc/wiki/Play-modes)
