@@ -12,7 +12,7 @@ List of commands we will be talking about:
 This command is used to start sounds.
 
 Ussage: `/openaudio play <selector/name> <url> [id] [mode]`
-* **`<selector/name>`** A name or selector, read more here: [Selectors wiki](https://github.com/Mindgamesnl/OpenAudioMc/wiki/Player-selectors
+* **`<selector/name>`** A name or selector, read more here: [Selectors wiki](https://github.com/Mindgamesnl/OpenAudioMc/wiki/Player-selectors)
 * **`<url>`** A url to a sound source, Supported formats are _mp3, live mp3, soundcloud_. We recomend [AudioLoad](https://audioload.nl/) or [SoundCloud](https://soundcloud.com/) for audio hosting.
 * **`[id]`** An optional sound id, used to directly target a sound, example: `mysound`
 * **`[mode]`** An optional mode to play in, a list of modes can be found here: [mode list](https://github.com/Mindgamesnl/OpenAudioMc/wiki/Play-modes)
