@@ -8,3 +8,4 @@ Chapter select:
 * [Permissions](https://github.com/Mindgamesnl/OpenAudioMc/wiki/Permissions)
 * [Play modes](https://github.com/Mindgamesnl/OpenAudioMc/wiki/Play-modes)
 * [Authentication](https://github.com/Mindgamesnl/OpenAudioMc/wiki/OpenAudioMc-Authentication)
+* [Speaker system](https://github.com/Mindgamesnl/OpenAudioMc/wiki/Speaker-system)
