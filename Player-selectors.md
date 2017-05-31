@@ -1,7 +1,7 @@
 **List of possible selectors**
 * `region:<world guard region name` This only selects players in a worldguard region. example: `region:spawn`
 * `permission:<permission node>` This only selects players with a sertain permission. example: `permission:essentials.build`
-* `hue:connected` This only selects players who have theire hue lights connected. example: `hue:connected`
+* `group:<group name>` This selects all players in a openaudio group. example: `group:party`
 
 
 **Ussage**
