@@ -12,3 +12,4 @@ Chapter select:
 * [User commands](https://github.com/Mindgamesnl/OpenAudioMc/wiki/User-commands)
 * [Group system](https://github.com/Mindgamesnl/OpenAudioMc/wiki/Player-groups)
 * [Client mode](https://github.com/Mindgamesnl/OpenAudioMc/wiki/Client-modes)
+* [Devbuild manual](https://github.com/Mindgamesnl/OpenAudioMc/wiki/Devbuild-manual)
