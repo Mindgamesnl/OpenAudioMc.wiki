@@ -15,3 +15,4 @@ A players group data will be removed after the player relogs
 
 You can list a groups members via the following command
 1. Execute command: `/oa group list <selector/name>` (example) _`/oa group list party`_
+![group result](https://puu.sh/wckwj/f05308ca48.png)
