@@ -74,7 +74,7 @@ The plugin needs to be compiled WITH maven and with WgRegionEvents, WorldGuard a
 
 ![](http://static.craftmend.com/spigot/openaudio/2/spigot/only-bg-bebas-neue-72p.png)
 **A bit serious talk**
-Openauiomc is free and we would love to keep it this way, but we need to host multiple servers (Socketio, webservers and more) and this is expensive :(
+OpenAudiomc is free and we would love to keep it this way, but we need to host multiple servers (Socketio, webservers and more) and this is expensive :(
 This is why i made a donation page, everything goes to the hosting for openaudio [Donation page]('http://donate.craftmend.com/').
 
 Thank you for reading :)
