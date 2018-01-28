@@ -36,7 +36,7 @@ Example: `/openaudio stop @a mysound`
 
 This command is used to toggle a sound (play and pause).
 
-Ussage: `/openaudio stop <selector/name> <id>`
+Ussage: `/openaudio toggle <selector/name> <id>`
 * **`<selector/name>`** A name or selector, read more here: [Selectors wiki](https://github.com/Mindgamesnl/OpenAudioMc/wiki/Player-selectors
 * **`<id>`** The sound id to target.
 Example: `/openaudio toggle @a mysound`
